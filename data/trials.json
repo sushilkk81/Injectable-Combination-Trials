@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-11-23",
-  "updated_label": "23 Nov 2026",
-  "count": 301,
+  "updated": "2026-11-30",
+  "updated_label": "30 Nov 2026",
+  "count": 302,
   "us_share": 0.69,
   "europe_share": 0.22,
   "share_basis": "Median of company-reported FY2025 regional splits for eight marketed injectable biologics on this page (Dupixent, Fasenra, Tezspire, Bimzelx, Zilbrysq, Entyvio, Benlysta, Sarclisa): US 69%, Europe 22%.",
@@ -546,11 +546,11 @@
     "United Kingdom"
    ],
    "cats": [
-    "Autoinjector",
-    "Prefilled syringe"
+    "Prefilled syringe",
+    "Autoinjector"
    ],
    "basis": "E",
-   "ev": "Guselkumab: Solution for injection in pre-filled syringe · Device: — The YpsoMate device is a 2-step autoinjector housing a pre-filled syringe with a permanent…",
+   "ev": "Guselkumab - solution for injection in pre-filled syringe - 100 mg/mL: Injection/infusion · Device: — UltraSafe PlusTM Passive Needle Guard (PFS-U) is assemble…",
    "eu": "2023-504740-33-00",
    "src": "EU",
    "us": true,
@@ -1848,14 +1848,14 @@
    "nct": "NCT07503873",
    "title": "A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC) Ublituximab Administered at Various Injection Sites and Relative …",
    "phase": "2",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "TG Therapeutics, Inc.",
    "stype": "Industry",
    "drugs": "Ublituximab",
    "cond": "Multiple Sclerosis",
    "n": 350,
    "start": "2026-04",
-   "pcd": "2027-07",
+   "pcd": "2027-03",
    "countries": [
     "Bosnia and Herzegovina",
     "Georgia",
@@ -2878,7 +2878,7 @@
    "title": "Evolocumab in STEMI",
    "phase": "3",
    "status": "Active, not recruiting",
-   "sponsor": "Sejong General Hospital",
+   "sponsor": "Bucheon Sejong Hospital",
    "stype": "Non-industry",
    "drugs": "Repatha®",
    "cond": "ST Elevation Myocardial Infarction",
@@ -4017,7 +4017,7 @@
    "nct": "NCT07339423",
    "title": "AMAZE 1: A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight Lose Weight",
    "phase": "3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "Novo Nordisk A/S",
    "stype": "Industry",
    "drugs": "NNC0487-0111",
@@ -4137,7 +4137,7 @@
    "nct": "NCT07481630",
    "title": "A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight and Knee Osteoarthritis Lose Weight …",
    "phase": "3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "Novo Nordisk A/S",
    "stype": "Industry",
    "drugs": "NNC0487-0111",
@@ -4195,12 +4195,12 @@
    "nct": "NCT07509307",
    "title": "AMAZE 6: A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People With Excess Body Weight and Knee Osteoarthritis Los…",
    "phase": "3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "Novo Nordisk A/S",
    "stype": "Industry",
    "drugs": "NNC0487-0111",
    "cond": "Obesity; Overweight",
-   "n": 400,
+   "n": 388,
    "start": "2026-04",
    "pcd": "2028-08",
    "countries": [
@@ -9146,7 +9146,7 @@
    "cond": "Metabolic Dysfunction Associated Steatohepatitis (MASH); Liver Fibrosis",
    "n": 1800,
    "start": "2024-10",
-   "pcd": "2031-12",
+   "pcd": "2029-06",
    "countries": [
     "United States",
     "Argentina",
@@ -9580,66 +9580,6 @@
     "europe": 0.91,
     "us_modelled": true,
     "eu_modelled": true
-   }
-  },
-  {
-   "nct": "NCT06813911",
-   "title": "Lp(a) Lowering Study of Pelacarsen (TQJ230) With Background Inclisiran in Participants With Elevated Lp(a) and Established ASCVD",
-   "phase": "3",
-   "status": "Active, not recruiting",
-   "sponsor": "Novartis Pharmaceuticals",
-   "stype": "Industry",
-   "drugs": "Pelacarsen; Inclisiran",
-   "cond": "Atherosclerotic Cardiovascular Disease (ASCVD)",
-   "n": 246,
-   "start": "2025-04",
-   "pcd": "2028-02",
-   "countries": [
-    "United States",
-    "China",
-    "France",
-    "Germany",
-    "Hong Kong",
-    "Italy",
-    "Netherlands",
-    "Puerto Rico",
-    "Spain",
-    "Taiwan",
-    "United Kingdom"
-   ],
-   "cats": [
-    "Prefilled syringe"
-   ],
-   "basis": "A",
-   "ev": "lacarsen will be provided as solution for injection in prefilled syringe 80 mg for subcutaneous injection. Placebo. Placebo w",
-   "src": "CT",
-   "eu": "",
-   "us": true,
-   "eea": [
-    "DE",
-    "ES",
-    "FR",
-    "IT",
-    "NL"
-   ],
-   "ukch": [
-    "UK"
-   ],
-   "india": false,
-   "ncountries": 11,
-   "rev": {
-    "asset": "Pelacarsen",
-    "kind": "forecast",
-    "ww": null,
-    "ww_low": null,
-    "ww_high": null,
-    "period": "peak",
-    "source": "William Blair, via BioPharma Dive",
-    "url": "https://www.biopharmadive.com/news/novartis-ionis-pelacarsen-lpa-horizon-study-results-fail/829736/",
-    "date": "2026-09-05",
-    "note": "US-only estimate made before the HORIZON outcomes trial failed (Sep 2026)",
-    "us": 6.0,
-    "europe": null
    }
   },
   {
@@ -11007,6 +10947,43 @@
    "rev": null
   },
   {
+   "nct": "NCT07742644",
+   "title": "A Study on the Immune Response and Safety of an Investigational Combined Measles, Mumps, Rubella and Varicella Vaccine, When Given to Healt…",
+   "phase": "3",
+   "status": "Not yet recruiting",
+   "sponsor": "GlaxoSmithKline",
+   "stype": "Industry",
+   "drugs": "MMRVNS vaccine; MMRV vaccine; DTaP-IPV vaccine",
+   "cond": "Measles; Mumps",
+   "n": 1860,
+   "start": "2026-08",
+   "pcd": "2028-06",
+   "countries": [
+    "United States",
+    "Argentina",
+    "Finland",
+    "Italy",
+    "Puerto Rico",
+    "Taiwan"
+   ],
+   "cats": [
+    "Prefilled syringe"
+   ],
+   "basis": "E",
+   "ev": ": Suspension for injection · Device: — Drug product vial co‑packed with a diluent provided in a prefilled syringe, as described in the IMPD‑Q.",
+   "eu": "2025-523277-42-00",
+   "src": "EU",
+   "us": true,
+   "eea": [
+    "FI",
+    "IT"
+   ],
+   "ukch": [],
+   "india": false,
+   "ncountries": 6,
+   "rev": null
+  },
+  {
    "nct": "NCT07793409",
    "title": "A Study to Evaluate the Long-term Safety and Efficacy of Lunsekimig in Adult Participants With Chronic Obstructive Pulmonary Disease (COPD)",
    "phase": "3",
@@ -11092,7 +11069,7 @@
    "nct": "NCT07850063",
    "title": "ELEVATE-LIVER: A Study to Test Whether Survodutide Helps Improve Heart Structure and Function in People With Overweight or Obesity and Fatt…",
    "phase": "3",
-   "status": "Not yet recruiting",
+   "status": "Recruiting",
    "sponsor": "Boehringer Ingelheim",
    "stype": "Industry",
    "drugs": "Survodutide",
@@ -14615,6 +14592,35 @@
    "src": "CT",
    "eu": "",
    "us": true,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 1,
+   "rev": null
+  },
+  {
+   "nct": "NCT07963345",
+   "title": "Gecacitinib Combined With Corticosteroids as First-Line Therapy for Grade II-IV Acute Graft-Versus-Host Disease",
+   "phase": "1/2",
+   "status": "Recruiting",
+   "sponsor": "Xiaoyu Zhu",
+   "stype": "Non-industry",
+   "drugs": "Gecacitinib Hydrochloride Tablets; Methylprednisolone Sodium Succinate for Injection",
+   "cond": "GVHD - Graft-Versus-Host Disease",
+   "n": 35,
+   "start": "2026-11",
+   "pcd": "2028-11",
+   "countries": [
+    "China"
+   ],
+   "cats": [
+    "Dual-chamber system"
+   ],
+   "basis": "A",
+   "ev": "solone Sodium Succinate for Injection. 40 mg per vial (dual-chamber vial); starting dose 1 mg/kg/day for grade II aGVHD an",
+   "src": "CT",
+   "eu": "",
+   "us": false,
    "eea": [],
    "ukch": [],
    "india": false,
