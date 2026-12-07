@@ -1,28 +1,28 @@
-2026-11-30T14:13:20.864232+00:00
-CT.gov query intr: 4511 studies
+2026-12-07T14:03:03.686932+00:00
+CT.gov query intr: 4518 studies
 CT.gov query titles: 1073 studies
-CT.gov query term: 4979 studies
-CT.gov query combo: 515 studies
-CT.gov query b_intr: 963 studies
-CT.gov query b_titles: 144 studies
-CT.gov query b_term: 1539 studies
-CT.gov unique studies screened: 6335
-CT.gov studies naming a device for a parenteral drug: 231
+CT.gov query term: 4987 studies
+CT.gov query combo: 511 studies
+CT.gov query b_intr: 966 studies
+CT.gov query b_titles: 146 studies
+CT.gov query b_term: 1541 studies
+CT.gov unique studies screened: 6342
+CT.gov studies naming a device for a parenteral drug: 232
 EU CTIS search 'autoinjector': 12 trials
 EU CTIS search 'auto-injector': 6 trials
-EU CTIS search 'pre-filled pen': 191 trials
+EU CTIS search 'pre-filled pen': 194 trials
 EU CTIS search 'prefilled pen': 6 trials
-EU CTIS search 'pre-filled syringe': 400 trials
+EU CTIS search 'pre-filled syringe': 402 trials
 EU CTIS search 'prefilled syringe': 33 trials
 EU CTIS search 'pen injector': 18 trials
-EU CTIS search 'on-body': 379 trials
+EU CTIS search 'on-body': 380 trials
 EU CTIS search 'injection device': 23 trials
 EU CTIS search 'cartridge': 12 trials
 EU CTIS search 'needle-free': 0 trials
 EU CTIS search 'wearable injector': 1 trials
 EU CTIS search 'dual chamber': 1 trials
 EU CTIS search 'implant': 42 trials
-EU CTIS ongoing Phase 2/3 candidates: 285
+EU CTIS ongoing Phase 2/3 candidates: 287
 EU CTIS trials listing a device for a parenteral product: 103
 Trials added from the EU register: 83
-Rows published: 302
+Rows published: 303

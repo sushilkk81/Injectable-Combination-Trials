@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-11-30",
-  "updated_label": "30 Nov 2026",
-  "count": 302,
+  "updated": "2026-12-07",
+  "updated_label": "7 Dec 2026",
+  "count": 303,
   "us_share": 0.69,
   "europe_share": 0.22,
   "share_basis": "Median of company-reported FY2025 regional splits for eight marketed injectable biologics on this page (Dupixent, Fasenra, Tezspire, Bimzelx, Zilbrysq, Entyvio, Benlysta, Sarclisa): US 69%, Europe 22%.",
@@ -3480,6 +3480,7 @@
     "Denmark",
     "France",
     "Germany",
+    "Israel",
     "Italy",
     "Japan",
     "Mexico",
@@ -3519,7 +3520,7 @@
     "UK"
    ],
    "india": false,
-   "ncountries": 24,
+   "ncountries": 25,
    "rev": null
   },
   {
@@ -3935,13 +3936,16 @@
    "cond": "ISS; SGA",
    "n": 254,
    "start": "2026-02",
-   "pcd": "2027-12",
+   "pcd": "2028-12",
    "countries": [
     "United States",
+    "Czechia",
     "France",
+    "Greece",
     "India",
     "Israel",
-    "Japan"
+    "Japan",
+    "Poland"
    ],
    "cats": [
     "Pen injector"
@@ -3953,11 +3957,14 @@
    "ev_eu": "GENOTROPIN 12 mg powder and solvent for solution for injection. (comparator): Solution for injection · Device: Genotropin Pen 12 — Genotropin Pen 12 Growth Hor…",
    "us": true,
    "eea": [
-    "FR"
+    "CZ",
+    "FR",
+    "GR",
+    "PL"
    ],
    "ukch": [],
    "india": true,
-   "ncountries": 5,
+   "ncountries": 8,
    "rev": null
   },
   {
@@ -4942,6 +4949,48 @@
    }
   },
   {
+   "nct": "NCT07970885",
+   "title": "A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People in China With Excess Body Weight Lose Weight",
+   "phase": "3",
+   "status": "Not yet recruiting",
+   "sponsor": "Novo Nordisk A/S",
+   "stype": "Industry",
+   "drugs": "NNC0487-0111",
+   "cond": "Obesity; Overweight",
+   "n": 300,
+   "start": "2026-12",
+   "pcd": "2028-11",
+   "countries": [
+    "China"
+   ],
+   "cats": [
+    "Pen injector"
+   ],
+   "basis": "A",
+   "ev": "11). NNC0487-0111. NNC0487-0111 will be administered subcutaneously using PDS290 pre-filled pen-injectors to one of the body parts: thigh, abdomen or",
+   "src": "CT",
+   "eu": "",
+   "us": false,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 1,
+   "rev": {
+    "asset": "Amycretin / zenagamtide",
+    "kind": "none",
+    "ww": null,
+    "ww_low": null,
+    "ww_high": null,
+    "period": "",
+    "source": "",
+    "url": "",
+    "date": "",
+    "note": "No public sales forecast found",
+    "us": null,
+    "europe": null
+   }
+  },
+  {
    "nct": "NCT03899402",
    "title": "Triple Therapy in T1DM",
    "phase": "2/3",
@@ -5758,7 +5807,7 @@
   {
    "title": "A Study to Investigate the Efficacy and Safety of Anifrolumab Administered as Subcutaneous Injection and Added to Standard of Care Compared…",
    "phase": "3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "AstraZeneca AB",
    "stype": "Industry",
    "drugs": "anifrolumab",
@@ -7049,7 +7098,7 @@
    "cond": "Gastro-enteropancreatic Neuroendocrine Tumor",
    "n": 332,
    "start": "2021-10",
-   "pcd": "2026-11",
+   "pcd": "2027-02",
    "countries": [
     "United States",
     "Australia",
@@ -7150,7 +7199,6 @@
     "China",
     "Colombia",
     "Czechia",
-    "Estonia",
     "France",
     "Germany",
     "Guatemala",
@@ -7181,7 +7229,6 @@
    "eea": [
     "CZ",
     "DE",
-    "EE",
     "ES",
     "FR",
     "HU",
@@ -7193,7 +7240,7 @@
     "UK"
    ],
    "india": true,
-   "ncountries": 27,
+   "ncountries": 26,
    "rev": null
   },
   {
@@ -7848,43 +7895,6 @@
    ],
    "india": true,
    "ncountries": 23,
-   "rev": null
-  },
-  {
-   "nct": "NCT05853354",
-   "title": "Comparative Efficacy, Safety, PK, and Immunogenicity Study",
-   "phase": "3",
-   "status": "Active, not recruiting",
-   "sponsor": "Luye Pharma Group Ltd.",
-   "stype": "Industry",
-   "drugs": "Denosumab",
-   "cond": "Osteoporosis, Postmenopausal",
-   "n": 392,
-   "start": "2023-04",
-   "pcd": "2025-07",
-   "countries": [
-    "United States",
-    "Bulgaria",
-    "Czechia",
-    "Japan",
-    "Poland"
-   ],
-   "cats": [
-    "Prefilled syringe"
-   ],
-   "basis": "A",
-   "ev": "reservative-free, solution of denosumab packed in 1-mL pre-filled glass syringes for subcutaneous administration.Each syringe contains",
-   "src": "CT",
-   "eu": "",
-   "us": true,
-   "eea": [
-    "BG",
-    "CZ",
-    "PL"
-   ],
-   "ukch": [],
-   "india": false,
-   "ncountries": 5,
    "rev": null
   },
   {
@@ -9308,7 +9318,7 @@
    "cond": "Polyarticular Course Juvenile Idiopathic Arthritis (JIA)",
    "n": 400,
    "start": "2026-01",
-   "pcd": "2029-05",
+   "pcd": "2030-11",
    "countries": [
     "United States",
     "Germany",
@@ -11917,12 +11927,12 @@
    "nct": "NCT05242484",
    "title": "A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
    "phase": "2",
-   "status": "Active, not recruiting",
+   "status": "Recruiting",
    "sponsor": "Janssen Research & Development, LLC",
    "stype": "Industry",
    "drugs": "Guselkumab; Golimumab; JNJ-78934804",
    "cond": "Colitis, Ulcerative",
-   "n": 577,
+   "n": 550,
    "start": "2022-09",
    "pcd": "2025-05",
    "countries": [
@@ -12597,6 +12607,35 @@
    "src": "CT",
    "eu": "",
    "us": true,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 1,
+   "rev": null
+  },
+  {
+   "nct": "NCT07333352",
+   "title": "Phase II Clinical Trial of PCV24 in Infants and Young Children Aged 2 Months (Minimum 6 Weeks) to 71 Months",
+   "phase": "2",
+   "status": "Active, not recruiting",
+   "sponsor": "Reinovax Biologics Co., LTD",
+   "stype": "Industry",
+   "drugs": "24-Valent Pneumococcal Polysaccharide Conjugate Vaccine (RZ700); 13-Valent Pneumococcal Polysaccharide Conjug…",
+   "cond": "Pneumococcal Infectious Disease",
+   "n": 480,
+   "start": "2025-09",
+   "pcd": "2026-10",
+   "countries": [
+    "China"
+   ],
+   "cats": [
+    "Prefilled syringe"
+   ],
+   "basis": "A",
+   "ev": "rrier proteins. Each dose contains 0.5 ml vaccine in a prefilled syringe. 13-Valent Pneumococcal Polysaccharide Conjugate Vac",
+   "src": "CT",
+   "eu": "",
+   "us": false,
    "eea": [],
    "ukch": [],
    "india": false,
@@ -13434,6 +13473,7 @@
     "United States",
     "Argentina",
     "Australia",
+    "Austria",
     "Belgium",
     "Brazil",
     "Chile",
@@ -13445,6 +13485,7 @@
     "Hungary",
     "Israel",
     "Italy",
+    "Mexico",
     "Netherlands",
     "Spain",
     "Sweden",
@@ -13459,6 +13500,7 @@
    "eu": "",
    "us": true,
    "eea": [
+    "AT",
     "BE",
     "CZ",
     "DK",
@@ -13474,7 +13516,7 @@
     "UK"
    ],
    "india": false,
-   "ncountries": 18,
+   "ncountries": 20,
    "rev": {
     "asset": "Frexalimab",
     "kind": "forecast",
@@ -13817,13 +13859,13 @@
    "nct": "NCT07596628",
    "title": "siRNA Microneedle Patches for Ear Keloid Post-Surgical Scars",
    "phase": "2",
-   "status": "Not yet recruiting",
+   "status": "Recruiting",
    "sponsor": "Ong Kim Yao",
    "stype": "Non-industry",
    "drugs": "Small interfering RNA (siRNA) Microneedle Patches; Intralesional Triamcinolone 40 mg/mL",
    "cond": "Keloid of Ear Lobe",
    "n": 158,
-   "start": "2026-06",
+   "start": "2026-08",
    "pcd": "2027-12",
    "countries": [
     "Singapore"
@@ -14352,6 +14394,7 @@
     "United States",
     "Argentina",
     "Australia",
+    "Austria",
     "Belgium",
     "Brazil",
     "Canada",
@@ -14364,6 +14407,7 @@
     "Israel",
     "Italy",
     "Japan",
+    "Mexico",
     "Netherlands",
     "New Zealand",
     "South Africa",
@@ -14381,6 +14425,7 @@
    "eu": "",
    "us": true,
    "eea": [
+    "AT",
     "BE",
     "DE",
     "DK",
@@ -14395,7 +14440,7 @@
     "UK"
    ],
    "india": false,
-   "ncountries": 22,
+   "ncountries": 24,
    "rev": {
     "asset": "NXT007",
     "kind": "forecast",
@@ -14490,7 +14535,15 @@
    "start": "2026-10",
    "pcd": "2028-10",
    "countries": [
-    "United States"
+    "United States",
+    "Brazil",
+    "Canada",
+    "Czechia",
+    "Germany",
+    "Hungary",
+    "Poland",
+    "South Korea",
+    "Spain"
    ],
    "cats": [
     "Drug-device combination (device type not stated)"
@@ -14500,10 +14553,16 @@
    "src": "CT",
    "eu": "",
    "us": true,
-   "eea": [],
+   "eea": [
+    "CZ",
+    "DE",
+    "ES",
+    "HU",
+    "PL"
+   ],
    "ukch": [],
    "india": false,
-   "ncountries": 1,
+   "ncountries": 9,
    "rev": null
   },
   {
@@ -14519,7 +14578,22 @@
    "start": "2026-09",
    "pcd": "2028-12",
    "countries": [
-    "United States"
+    "United States",
+    "Australia",
+    "Canada",
+    "Denmark",
+    "France",
+    "Germany",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Poland",
+    "South Korea",
+    "Spain",
+    "Taiwan",
+    "Thailand",
+    "Turkey (Türkiye)",
+    "United Kingdom"
    ],
    "cats": [
     "Drug-device combination (device type not stated)"
@@ -14529,10 +14603,21 @@
    "src": "CT",
    "eu": "",
    "us": true,
-   "eea": [],
-   "ukch": [],
+   "eea": [
+    "DE",
+    "DK",
+    "ES",
+    "FR",
+    "HU",
+    "IE",
+    "IT",
+    "PL"
+   ],
+   "ukch": [
+    "UK"
+   ],
    "india": false,
-   "ncountries": 1,
+   "ncountries": 16,
    "rev": null
   },
   {
