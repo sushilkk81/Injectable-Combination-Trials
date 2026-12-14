@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-07",
-  "updated_label": "7 Dec 2026",
-  "count": 303,
+  "updated": "2026-12-14",
+  "updated_label": "14 Dec 2026",
+  "count": 304,
   "us_share": 0.69,
   "europe_share": 0.22,
   "share_basis": "Median of company-reported FY2025 regional splits for eight marketed injectable biologics on this page (Dupixent, Fasenra, Tezspire, Bimzelx, Zilbrysq, Entyvio, Benlysta, Sarclisa): US 69%, Europe 22%.",
@@ -1378,6 +1378,34 @@
    "rev": null
   },
   {
+   "nct": "NCT07981506",
+   "title": "Efficacy, Safety, and Immunogenicity of GR1802 Injection in Adolescents With Moderate-to-Severe Atopic Dermatitis",
+   "phase": "3",
+   "status": "Not yet recruiting",
+   "sponsor": "Genrix (Shanghai) Biopharmaceutical Co., Ltd.",
+   "stype": "Industry",
+   "drugs": "GR1802 injection",
+   "cond": "Atopic Dermatitis",
+   "n": 180,
+   "start": "2026-12",
+   "pcd": "2027-09",
+   "countries": [],
+   "cats": [
+    "Autoinjector",
+    "Prefilled syringe"
+   ],
+   "basis": "A",
+   "ev": "njection (150 mg/1 mL prefilled syringe or 300 mg/2 mL autoinjector, SC injection). Core Treatment Period (Weeks 0-18):",
+   "src": "CT",
+   "eu": "",
+   "us": false,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 0,
+   "rev": null
+  },
+  {
    "nct": "NCT03466411",
    "title": "A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease",
    "phase": "2/3",
@@ -2595,68 +2623,6 @@
    "india": false,
    "ncountries": 6,
    "rev": null
-  },
-  {
-   "nct": "NCT05726227",
-   "title": "A Research Study on How Well Semaglutide Helps Children and Teenagers With Excess Body Weight Lose Weight",
-   "phase": "3",
-   "status": "Active, not recruiting",
-   "sponsor": "Novo Nordisk A/S",
-   "stype": "Industry",
-   "drugs": "Semaglutide",
-   "cond": "Obesity",
-   "n": 212,
-   "start": "2023-07",
-   "pcd": "2025-10",
-   "countries": [
-    "United States",
-    "Austria",
-    "Belgium",
-    "Denmark",
-    "Germany",
-    "Israel",
-    "Mexico",
-    "Portugal",
-    "Sweden",
-    "United Kingdom"
-   ],
-   "cats": [
-    "Pen injector"
-   ],
-   "basis": "E",
-   "ev": "Wegovy 0.5 mg FlexTouch solution for injection in pre-filled pen: Solution for injection · Device: N/A — The device is a prefilled, fixed, multi-dose pen-injec…",
-   "eu": "2022-502922-41-00",
-   "src": "EU",
-   "us": true,
-   "eea": [
-    "AT",
-    "BE",
-    "DE",
-    "DK",
-    "PT",
-    "SE"
-   ],
-   "ukch": [
-    "UK"
-   ],
-   "india": false,
-   "ncountries": 10,
-   "rev": {
-    "asset": "Semaglutide (Ozempic + Wegovy)",
-    "kind": "actual",
-    "ww": 31.15,
-    "ww_low": null,
-    "ww_high": null,
-    "period": "FY2025",
-    "source": "Novo Nordisk FY2025 report",
-    "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000006/caq42025.htm",
-    "date": "2026-02-03",
-    "note": "DKK 206,195m (Ozempic 127,089m, Wegovy 79,106m) at Novo 2025 average DKK 6.62/$",
-    "us": 21.49,
-    "europe": 6.85,
-    "us_modelled": true,
-    "eu_modelled": true
-   }
   },
   {
    "nct": "NCT05778071",
@@ -4542,12 +4508,12 @@
    "nct": "NCT07668414",
    "title": "A Research Study Investigating How Well the Medicine Zenagamtide Helps People With Excess Body Weight Lose Weight Compared to Semaglutide",
    "phase": "3",
-   "status": "Recruiting",
+   "status": "Active, not recruiting",
    "sponsor": "Novo Nordisk A/S",
    "stype": "Industry",
    "drugs": "Zenagamtide; Semaglutide",
    "cond": "Overweight; Obesity",
-   "n": 650,
+   "n": 629,
    "start": "2026-09",
    "pcd": "2028-10",
    "countries": [
@@ -4952,7 +4918,7 @@
    "nct": "NCT07970885",
    "title": "A Research Study Investigating How Well the Medicine NNC0487-0111 Helps People in China With Excess Body Weight Lose Weight",
    "phase": "3",
-   "status": "Not yet recruiting",
+   "status": "Recruiting",
    "sponsor": "Novo Nordisk A/S",
    "stype": "Industry",
    "drugs": "NNC0487-0111",
@@ -5614,7 +5580,7 @@
    "cond": "Opioid Use Disorder; Opioid Use Disorder, Moderate",
    "n": 310,
    "start": "2026-01",
-   "pcd": "2027-09",
+   "pcd": "2028-03",
    "countries": [
     "United States"
    ],
@@ -5943,7 +5909,7 @@
    "ev": "cipants will receive risankizumab dose 1 or dose 2 via pre-filled syringes Q8W.. Participants who tolerate and derive benefit f",
    "src": "CT",
    "eu": "2023-506399-28-00",
-   "ev_eu": "ABBV-066: Solution for injection in pre-filled syringe",
+   "ev_eu": "Risankizumab: Solution for injection in pre-filled syringe",
    "us": true,
    "eea": [
     "AT",
@@ -6750,72 +6716,6 @@
     "note": "IgA nephropathy only",
     "us": 1.52,
     "europe": 0.48,
-    "us_modelled": true,
-    "eu_modelled": true
-   }
-  },
-  {
-   "nct": "NCT04877691",
-   "title": "Subcutaneous Anifrolumab in Adult Patients With Systemic Lupus Erythematosus",
-   "phase": "3",
-   "status": "Active, not recruiting",
-   "sponsor": "AstraZeneca",
-   "stype": "Industry",
-   "drugs": "Medi-546",
-   "cond": "Systemic Lupus Erythematosus",
-   "n": 367,
-   "start": "2021-06",
-   "pcd": "2025-08",
-   "countries": [
-    "United States",
-    "Argentina",
-    "Bulgaria",
-    "Chile",
-    "Colombia",
-    "Germany",
-    "Hungary",
-    "Japan",
-    "Mexico",
-    "Philippines",
-    "Poland",
-    "Spain",
-    "Thailand",
-    "Ukraine",
-    "United Kingdom"
-   ],
-   "cats": [
-    "Prefilled syringe"
-   ],
-   "basis": "A",
-   "ev": "e administration. Placebo. Solution for injection in aPFS. Solution for injection in aPFS. Solution for inje",
-   "src": "CT",
-   "eu": "",
-   "us": true,
-   "eea": [
-    "BG",
-    "DE",
-    "ES",
-    "HU",
-    "PL"
-   ],
-   "ukch": [
-    "UK"
-   ],
-   "india": false,
-   "ncountries": 15,
-   "rev": {
-    "asset": "Anifrolumab (Saphnelo)",
-    "kind": "actual",
-    "ww": 0.69,
-    "ww_low": null,
-    "ww_high": null,
-    "period": "FY2025",
-    "source": "AstraZeneca FY2025 results",
-    "url": "https://www.astrazeneca.com/content/dam/az/PDF/2025/Q4-FY/Full-year-Q4-2025-results-announcement.pdf",
-    "date": "2026-02-10",
-    "note": "",
-    "us": 0.48,
-    "europe": 0.15,
     "us_modelled": true,
     "eu_modelled": true
    }
@@ -10762,7 +10662,9 @@
    "pcd": "2028-06",
    "countries": [
     "United States",
+    "Armenia",
     "Georgia",
+    "Switzerland",
     "United Kingdom"
    ],
    "cats": [
@@ -10775,10 +10677,11 @@
    "us": true,
    "eea": [],
    "ukch": [
+    "CH",
     "UK"
    ],
    "india": false,
-   "ncountries": 3,
+   "ncountries": 5,
    "rev": {
     "asset": "Efgartigimod (Vyvgart)",
     "kind": "actual",
@@ -11208,6 +11111,62 @@
    "ukch": [],
    "india": false,
    "ncountries": 0,
+   "rev": null
+  },
+  {
+   "nct": "NCT07981012",
+   "title": "A Clinical Trial to Learn More About the Safety and Effects of Farabursen in People With Autosomal Dominant Polycystic Kidney Disease (ADPK…",
+   "phase": "3",
+   "status": "Not yet recruiting",
+   "sponsor": "Novartis Pharmaceuticals",
+   "stype": "Industry",
+   "drugs": "Farabursen",
+   "cond": "Autosomal Dominant Polycystic Kidney Disease",
+   "n": 966,
+   "start": "2026-12",
+   "pcd": "2030-06",
+   "countries": [],
+   "cats": [
+    "Prefilled syringe"
+   ],
+   "basis": "A",
+   "ev": "sen. Farabursen. Farabursen fixed dose provided in a prefilled syringe (PFS) Placebo. a prefilled syringe (PFS) to deliver",
+   "src": "CT",
+   "eu": "",
+   "us": false,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 0,
+   "rev": null
+  },
+  {
+   "nct": "NCT07981038",
+   "title": "Long-term Safety and Efficacy of Olokizumab in Patients With Polymyalgia Rheumatica Who Completed a 16-Week Main Study",
+   "phase": "3",
+   "status": "Active, not recruiting",
+   "sponsor": "R-Pharm",
+   "stype": "Industry",
+   "drugs": "Olokizumab 64 mg",
+   "cond": "Polymyalgia Rheumatica",
+   "n": 116,
+   "start": "2025-10",
+   "pcd": "2027-11",
+   "countries": [
+    "Russia"
+   ],
+   "cats": [
+    "Prefilled syringe"
+   ],
+   "basis": "A",
+   "ev": "izumab 64 mg. Solution for subcutaneous injection in a prefilled syringe (1 mL) with a concentration of 160 mg/mL, administered",
+   "src": "CT",
+   "eu": "",
+   "us": false,
+   "eea": [],
+   "ukch": [],
+   "india": false,
+   "ncountries": 1,
    "rev": null
   },
   {
@@ -12502,7 +12461,7 @@
    "stype": "Industry",
    "drugs": "AZD2373-Arm 1; AZD2373-Arm 2",
    "cond": "APOL1-Mediated Kidney Disease",
-   "n": 63,
+   "n": 81,
    "start": "2025-03",
    "pcd": "2027-10",
    "countries": [
@@ -12886,6 +12845,7 @@
    "countries": [
     "United States",
     "Belgium",
+    "Germany",
     "Greece",
     "Italy",
     "Japan",
@@ -12902,6 +12862,7 @@
    "us": true,
    "eea": [
     "BE",
+    "DE",
     "ES",
     "GR",
     "IT",
@@ -12909,7 +12870,7 @@
    ],
    "ukch": [],
    "india": false,
-   "ncountries": 7,
+   "ncountries": 8,
    "rev": null
   },
   {
@@ -14503,7 +14464,10 @@
    "pcd": "2030-07",
    "countries": [
     "United States",
+    "Canada",
+    "South Korea",
     "Taiwan",
+    "Turkey (Türkiye)",
     "United Kingdom"
    ],
    "cats": [
@@ -14519,7 +14483,7 @@
     "UK"
    ],
    "india": false,
-   "ncountries": 3,
+   "ncountries": 6,
    "rev": null
   },
   {
